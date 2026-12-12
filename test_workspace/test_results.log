@@ -1,0 +1,6 @@
+✗ FAIL: Normal file creation
+    Expected: Script executes successfully
+    Actual: Script failed
+✗ FAIL: File overwrite
+    Expected: Script executes successfully
+    Actual: Script failed
